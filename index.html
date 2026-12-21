@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viibeo — Tự động hoá video TikTok faceless</title>
+<meta name="description" content="Viibeo helps creators plan, produce and publish faceless short videos to TikTok. Viibeo giúp nhà sáng tạo lên ý tưởng, sản xuất và đăng video ngắn faceless lên TikTok.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<style>
+  :root{--bg:#0d1017;--card:#161c2a;--text:#f2f5fa;--muted:#a7b0c2;--cyan:#25f4ee;--pink:#fe2c55;--line:#26304a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+  header img{width:56px;height:56px;border-radius:14px;display:block}
+  .brand{font-size:28px;font-weight:800;letter-spacing:.2px}
+  .tagline{color:var(--muted);font-size:14px}
+  nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+  nav a{color:var(--text);text-decoration:none}
+  nav a:hover{color:var(--cyan)}
+  .hero{padding:56px 0 28px;text-align:center}
+  .hero img{width:132px;height:132px;border-radius:30px}
+  h1{font-size:42px;line-height:1.2;margin:22px 0 12px}
+  .lead{color:var(--muted);font-size:18px;max-width:720px;margin:0 auto}
+  section{padding:26px 0}
+  h2{font-size:26px;margin:0 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:var(--muted)}
+  .steps{color:var(--muted);padding-left:22px}
+  .steps li{margin:8px 0}
+  .steps strong{color:var(--text)}
+  .en{border-top:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  footer img{width:28px;height:28px;border-radius:7px}
+  footer nav{margin-left:auto}
+  @media(max-width:640px){h1{font-size:32px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon-512.png" alt="Viibeo icon" width="56" height="56">
+    <div>
+      <div class="brand">Viibeo</div>
+      <div class="tagline">Faceless TikTok automation</div>
+    </div>
+    <nav>
+      <a href="#features">Tính năng</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <img src="icon-512.png" alt="Viibeo — biểu tượng chữ V và nút phát video" width="132" height="132">
+      <h1>Viibeo — video TikTok faceless, tự động hoá từ ý tưởng đến đăng bài</h1>
+      <p class="lead">Viibeo là công cụ hỗ trợ nhà sáng tạo nội dung xây dựng kênh video ngắn không lộ mặt (faceless): lên ý tưởng và kịch bản, sản xuất video dọc, lên lịch và đăng lên tài khoản TikTok mà người dùng đã kết nối và cấp quyền.</p>
+    </div>
+
+    <section id="features">
+      <h2>Tính năng chính</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Ý tưởng &amp; kịch bản</h3>
+          <p>Gợi ý chủ đề và dàn ý kịch bản ngắn phù hợp định dạng video dọc, theo niche của kênh.</p>
+        </div>
+        <div class="card">
+          <h3>Sản xuất video faceless</h3>
+          <p>Dựng video không cần quay mặt: hình ảnh, giọng đọc, phụ đề và nhạc nền được ghép thành video hoàn chỉnh.</p>
+        </div>
+        <div class="card">
+          <h3>Lên lịch nội dung</h3>
+          <p>Quản lý hàng đợi video, tiêu đề, mô tả và hashtag; chuẩn bị nội dung theo lịch đăng đều đặn.</p>
+        </div>
+        <div class="card">
+          <h3>Đăng lên TikTok</h3>
+          <p>Sau khi người dùng kết nối tài khoản TikTok qua OAuth và phê duyệt, Viibeo tải video lên bằng TikTok Content Posting API theo đúng quyền được cấp.</p>
+        </div>
+        <div class="card">
+          <h3>Kiểm soát trước khi đăng</h3>
+          <p>Người dùng xem trước và xác nhận nội dung, chú thích và chế độ hiển thị trước mỗi lần đăng.</p>
+        </div>
+        <div class="card">
+          <h3>Quản lý kênh</h3>
+          <p>Theo dõi trạng thái các video đã chuẩn bị và đã đăng trong một bảng điều khiển duy nhất.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cách hoạt động</h2>
+      <ol class="steps">
+        <li><strong>Kết nối TikTok:</strong> người dùng đăng nhập TikTok và cấp quyền cho Viibeo qua OAuth của TikTok. Viibeo không bao giờ nhận mật khẩu TikTok của người dùng.</li>
+        <li><strong>Tạo video:</strong> chọn chủ đề, Viibeo hỗ trợ kịch bản và dựng video faceless.</li>
+        <li><strong>Duyệt &amp; đăng:</strong> người dùng kiểm tra video, tiêu đề và cài đặt, rồi xác nhận đăng. Video được tải lên qua TikTok Content Posting API.</li>
+      </ol>
+      <p class="lead" style="text-align:left;margin:0">Trang này là trang giới thiệu công khai của Viibeo. Ứng dụng không yêu cầu đăng nhập trên trang này.</p>
+    </section>
+
+    <section class="en" lang="en">
+      <h2>About Viibeo (English)</h2>
+      <p class="lead" style="text-align:left;margin:0">Viibeo is a faceless TikTok automation tool for short-form creators. It helps users plan content ideas and scripts, produce vertical faceless videos (visuals, voiceover, captions and music), schedule them, and — after the user connects their TikTok account via TikTok OAuth and approves each post — upload videos through the TikTok Content Posting API using only the permissions the user granted. Viibeo never receives the user's TikTok password. This is Viibeo's public information page; no login is required or offered here.</p>
+    </section>
+  </main>
+
+  <footer>
+    <img src="icon-512.png" alt="" width="28" height="28">
+    <span>© 2026 Viibeo. Liên hệ / Contact: <a href="mailto:appsupervisorhelp@gmail.com">appsupervisorhelp@gmail.com</a></span>
+    <nav>
+      <a href="privacy.html">Chính sách quyền riêng tư</a>
+      <a href="terms.html">Điều khoản sử dụng</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>
